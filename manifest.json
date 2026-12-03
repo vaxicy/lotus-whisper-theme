@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Lotus Whisper Theme",
+  "version": "1.0.0",
+  "description": "A calm solid-color theme with deep pond green, moss green and soft cream, inspired by a quiet lotus pond.",
+  "icons": {"128": "logo/logo128.png"},
+  "theme": {
+    "colors": {
+      "frame": [10,51,35],
+      "frame_inactive": [44,79,57],
+      "toolbar": [131,153,88],
+      "tab_text": [10,51,35],
+      "tab_background_text": [247,244,213],
+      "tab_background_text_inactive": [247,244,213],
+      "bookmark_text": [10,51,35],
+      "toolbar_text": [10,51,35],
+      "toolbar_button_icon": [10,51,35],
+      "omnibox_background": [247,244,213],
+      "omnibox_text": [10,51,35],
+      "ntp_background": [247,244,213],
+      "ntp_text": [10,51,35],
+      "ntp_link": [16,86,102],
+      "ntp_header": [10,51,35],
+      "button_background": [211,150,140]
+    }
+  }
+}
